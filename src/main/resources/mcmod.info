@@ -1,0 +1,23 @@
+[
+  {
+    "modid": "backpackbubbles",
+    "name": "Backpack Bubbles",
+    "description": "Allows for Quark Oddities' backpack to be equipped in Baubles' body slot",
+    "version": "$version",
+    "authorList": [ "ChloeDawn", "Hippo0824" ],
+    "url": "https://github.com/hippo08241/BackpackBubbles-CRE",
+    "useDependencyInformation": true,
+    "dependencies": [
+      "quark@[r1.6-179,)",
+      "quarkoddities@[1,)",
+      "baubles@[2.0.0,)",
+      "forge@[14.23.5.2847,)"
+    ],
+    "requiredMods": [
+      "quark@[r1.6-179,)",
+      "quarkoddities@[1,)",
+      "baubles@[2.0.0,)",
+      "forge@[14.23.5.2847,)"
+    ]
+  }
+]
